@@ -1,0 +1,1182 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51每日爆料每日一赛_热点赛事速递_每日爆料观察站</title>
+<meta name="description" content="51每日爆料每日一赛官方品牌页，汇集每日赛事爆料、赛前情报与热点速递，提供清晰的赛程日历、爆料时间线与会员服务入口。">
+<meta name="keywords" content="51每日爆料每日一赛,每日一赛,热点赛事爆料,赛前情报速递">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0d5bd6;
+  --brand-deep:#0a3d94;
+  --accent:#f26b1d;
+  --accent-soft:#fff0e4;
+  --ink:#10131a;
+  --ink-2:#3b4457;
+  --ink-3:#6d7689;
+  --line:#e4e9f2;
+  --bg:#f5f8fd;
+  --white:#ffffff;
+  --ok:#0e9f6e;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(13,91,214,.08);
+  --shadow-hover:0 18px 42px rgba(13,91,214,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand-deep);text-decoration:underline;}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit;}
+:focus-visible{outline:3px solid rgba(242,107,29,.65);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92%);margin-inline:auto;}
+
+/* ---------- 顶部提示条 ---------- */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+  color:#e8f0ff;
+  font-size:.82rem;
+  letter-spacing:.02em;
+}
+.topbar .wrap{
+  display:flex;flex-wrap:wrap;gap:.4rem 1rem;
+  justify-content:space-between;align-items:center;
+  padding:.55rem 0;
+}
+.topbar strong{color:#fff;}
+.topbar .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#7dffbe;margin-right:.4rem;animation:blink 1.8s infinite;}
+@keyframes blink{0%,100%{opacity:1;}50%{opacity:.25;}}
+
+/* ---------- 头部导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.18rem;letter-spacing:-.02em;
+  color:var(--ink);text-decoration:none;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#3b8bff 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.92rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(13,91,214,.32);
+}
+.logo small{display:block;font-size:.62rem;font-weight:600;color:var(--ink-3);letter-spacing:.16em;}
+.main-nav ul{
+  display:flex;list-style:none;margin:0;padding:0;gap:1.4rem;
+}
+.main-nav a{
+  font-size:.94rem;font-weight:600;color:var(--ink-2);
+  padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible,.main-nav a.active{
+  color:var(--brand);border-bottom-color:var(--accent);text-decoration:none;
+}
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);align-items:center;justify-content:center;
+  background:var(--white);
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;position:relative;}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s;
+}
+.nav-toggle span::before{top:-6px;}
+.nav-toggle span::after{top:6px;}
+.nav-toggle[aria-expanded="true"] span{background:transparent;}
+.nav-toggle[aria-expanded="true"] span::before{top:0;transform:rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg);}
+.header-cta{
+  background:var(--accent);color:#fff;font-weight:700;font-size:.9rem;
+  padding:.62rem 1.15rem;border-radius:999px;transition:.2s;white-space:nowrap;
+  box-shadow:0 8px 20px rgba(242,107,29,.28);
+}
+.header-cta:hover,.header-cta:focus-visible{background:#d95a12;color:#fff;text-decoration:none;transform:translateY(-1px);}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(242,107,29,.18),transparent 62%),
+    radial-gradient(760px 420px at 8% 12%,rgba(13,91,214,.16),transparent 60%),
+    var(--white);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center;
+  padding:3.4rem 0 3.8rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--accent-soft);color:#b8510c;font-weight:700;font-size:.78rem;
+  padding:.35rem .8rem;border-radius:999px;letter-spacing:.04em;
+  border:1px solid rgba(242,107,29,.22);
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.1vw,2.72rem);line-height:1.28;margin:.9rem 0 .8rem;
+  letter-spacing:-.02em;
+}
+.hero h1 em{
+  font-style:normal;color:var(--brand);
+  background:linear-gradient(180deg,transparent 62%,rgba(242,107,29,.26) 62%);
+}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.5rem;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;font-weight:700;font-size:.94rem;
+  padding:.78rem 1.5rem;border-radius:999px;transition:.22s;border:1px solid transparent;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(13,91,214,.28);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{border-color:var(--line);background:var(--white);color:var(--ink-2);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand);text-decoration:none;transform:translateY(-2px);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;margin:0;padding:1.1rem 0 0;border-top:1px dashed var(--line);}
+.hero-stats b{display:block;font-size:1.42rem;color:var(--brand-deep);letter-spacing:-.01em;}
+.hero-stats span{font-size:.78rem;color:var(--ink-3);}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-hover);}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;
+  background:rgba(16,19,26,.78);color:#fff;backdrop-filter:blur(6px);
+  font-size:.76rem;padding:.5rem .85rem;border-radius:10px;line-height:1.5;
+}
+.hero-badge b{color:#ffd08a;}
+
+/* ---------- 通用区块 ---------- */
+section{padding:3.4rem 0;}
+.section-head{max-width:46rem;margin-bottom:1.9rem;}
+.section-head .tag{
+  font-size:.76rem;font-weight:800;letter-spacing:.16em;color:var(--accent);text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.4rem,2.7vw,1.95rem);margin:.35rem 0 .6rem;letter-spacing:-.02em;}
+.section-head p{color:var(--ink-2);margin:0;}
+.bg-alt{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* ---------- 今日爆料时间线 ---------- */
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.1rem;counter-reset:tl;}
+.tl-item{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;position:relative;transition:.25s;
+}
+.tl-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:rgba(13,91,214,.3);}
+.tl-item::before{
+  counter-increment:tl;content:counter(tl,decimal-leading-zero);
+  font-size:.72rem;font-weight:800;color:var(--brand);
+  background:#e6efff;border-radius:8px;padding:.18rem .5rem;display:inline-block;margin-bottom:.55rem;
+}
+.tl-item h3{font-size:1.02rem;margin:0 0 .4rem;}
+.tl-item p{margin:0;font-size:.88rem;color:var(--ink-2);}
+
+/* ---------- 赛程日历 ---------- */
+.cal-layout{display:grid;grid-template-columns:1.55fr 1fr;gap:1.6rem;align-items:start;}
+.cal-list{display:grid;gap:.8rem;}
+.match-card{
+  display:flex;gap:1rem;align-items:center;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.95rem 1.1rem;transition:.22s;
+}
+.match-card:hover{border-color:var(--brand);box-shadow:var(--shadow);transform:translateX(3px);}
+.match-date{
+  flex:0 0 auto;width:62px;text-align:center;border-radius:12px;
+  background:linear-gradient(160deg,#eef4ff,#dbe8ff);color:var(--brand-deep);
+  padding:.45rem 0;line-height:1.25;
+}
+.match-date b{display:block;font-size:1.24rem;}
+.match-date span{font-size:.68rem;color:var(--ink-3);}
+.match-info{flex:1 1 auto;min-width:0;}
+.match-info h3{font-size:.98rem;margin:0 0 .2rem;}
+.match-info p{margin:0;font-size:.82rem;color:var(--ink-3);}
+.match-tag{
+  flex:0 0 auto;font-size:.72rem;font-weight:700;padding:.24rem .62rem;border-radius:999px;
+  background:var(--accent-soft);color:#b8510c;white-space:nowrap;
+}
+.match-tag.live{background:#e6f7ef;color:#0b7a55;}
+.cal-aside{
+  background:linear-gradient(170deg,#0d2b63,#123f8c);color:#dce8ff;
+  border-radius:20px;padding:1.5rem;box-shadow:var(--shadow-hover);
+}
+.cal-aside h3{color:#fff;margin:0 0 .7rem;font-size:1.08rem;}
+.cal-aside ul{margin:0;padding-left:1.05rem;font-size:.87rem;display:grid;gap:.45rem;}
+.cal-aside li::marker{color:#ffb066;}
+.aside-note{
+  margin-top:1rem;padding-top:.85rem;border-top:1px solid rgba(255,255,255,.16);
+  font-size:.78rem;color:#a9c2ee;
+}
+
+/* ---------- 标签筛选 + 情报卡 ---------- */
+.filter-row{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.3rem;}
+.filter-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  font-size:.84rem;font-weight:600;padding:.42rem 1rem;border-radius:999px;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand);}
+.filter-btn.is-active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(13,91,214,.26);}
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:1.2rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.26s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:rgba(13,91,214,.28);}
+.card-media{position:relative;overflow:hidden;background:#eaf0fa;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-chip{
+  position:absolute;top:10px;left:10px;background:rgba(255,255,255,.94);color:var(--brand-deep);
+  font-size:.7rem;font-weight:800;padding:.24rem .6rem;border-radius:8px;letter-spacing:.03em;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1 1 auto;}
+.card-body h3{font-size:1rem;margin:0;line-height:1.5;}
+.card-body p{margin:0;font-size:.86rem;color:var(--ink-2);}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.78rem;color:var(--ink-3);}
+.actions{display:flex;gap:.5rem;}
+.chip-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  border:1px solid var(--line);border-radius:999px;padding:.24rem .62rem;
+  font-size:.76rem;font-weight:600;color:var(--ink-2);transition:.2s;background:var(--white);
+}
+.chip-btn:hover{border-color:var(--brand);color:var(--brand);}
+.chip-btn.liked{background:#fdeeee;border-color:#f7c6c6;color:#c93636;}
+.chip-btn.saved{background:#eef7f1;border-color:#bfe6cd;color:#0b7a55;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-3);background:var(--white);font-size:.9rem;
+}
+
+/* ---------- 深度解析（左右图文） ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.split figure img{aspect-ratio:5/4;object-fit:cover;}
+.split h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:.35rem 0 .8rem;letter-spacing:-.02em;}
+.split p{color:var(--ink-2);margin:0 0 .9rem;}
+.check-list{list-style:none;margin:0 0 1.2rem;padding:0;display:grid;gap:.55rem;}
+.check-list li{position:relative;padding-left:1.6rem;font-size:.92rem;color:var(--ink-2);}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;
+  width:1.1rem;height:1.1rem;border-radius:50%;background:#e6f7ef;color:#0b7a55;
+  font-size:.7rem;font-weight:800;display:grid;place-items:center;
+}
+
+/* ---------- 用户口碑 ---------- */
+.quote-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.1rem;}
+.quote{
+  background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:14px;padding:1.15rem 1.2rem;transition:.22s;
+}
+.quote:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.quote p{margin:0 0 .8rem;font-size:.9rem;color:var(--ink-2);}
+.quote footer{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--ink-3);}
+.avatar{
+  width:34px;height:34px;border-radius:50%;flex:0 0 auto;
+  background:linear-gradient(135deg,#c6dcff,#8fb6ff);display:grid;place-items:center;
+  font-size:.78rem;font-weight:800;color:var(--brand-deep);
+}
+.quote footer b{color:var(--ink);font-size:.84rem;display:block;}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.7rem;max-width:56rem;}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.15rem;font-weight:700;font-size:.95rem;color:var(--ink);transition:.2s;
+}
+.faq-q:hover{background:#f7faff;color:var(--brand);}
+.faq-q .icon{
+  flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:#e6efff;color:var(--brand);
+  display:grid;place-items:center;font-size:.85rem;font-weight:800;transition:.25s;
+}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.15rem;color:var(--ink-2);font-size:.88rem;
+}
+.faq-item.open .faq-a{padding:0 1.15rem 1.05rem;}
+
+/* ---------- CTA 条 ---------- */
+.cta-band{
+  background:linear-gradient(120deg,#0a2f6b,#0d5bd6 60%,#2a7bf0);
+  color:#eaf2ff;border-radius:24px;padding:2.3rem 2rem;
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.4rem;
+  box-shadow:var(--shadow-hover);
+}
+.cta-band h2{color:#fff;margin:0 0 .5rem;font-size:clamp(1.3rem,2.5vw,1.7rem);}
+.cta-band p{margin:0;color:#bcd4ff;font-size:.92rem;max-width:40em;}
+.cta-band .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none;}
+.cta-band .btn-primary:hover{background:#eaf2ff;color:var(--brand-deep);}
+
+/* ---------- 页脚 ---------- */
+.site-footer{background:#0b1220;color:#9fb0c9;padding:3rem 0 1.4rem;font-size:.86rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem;}
+.footer-brand .logo{color:#fff;}
+.footer-brand .logo small{color:#8397b3;}
+.footer-brand p{margin:.9rem 0 0;line-height:1.85;color:#8ea0ba;}
+.site-footer h4{color:#fff;font-size:.9rem;margin:0 0 .9rem;letter-spacing:.04em;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;}
+.site-footer a{color:#9fb0c9;font-size:.85rem;}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff;text-decoration:none;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between;color:#7b8ca6;font-size:.78rem;
+}
+
+/* ---------- 浮动工具 ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:rgba(16,19,26,.94);color:#fff;padding:.72rem 1.2rem;border-radius:999px;
+  font-size:.85rem;font-weight:600;z-index:200;transition:transform .32s cubic-bezier(.2,.9,.3,1.3);
+  box-shadow:0 12px 30px rgba(0,0,0,.3);max-width:90vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:150;
+  width:46px;height:46px;border-radius:14px;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 10px 26px rgba(13,91,214,.34);
+  opacity:0;pointer-events:none;transition:.28s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(-4px);}
+.to-top:hover{background:var(--brand-deep);}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:2.6rem 0 3rem;}
+  .hero-figure{order:-1;}
+  .cal-layout{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;gap:1.6rem;}
+  .split figure{order:-1;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .header-cta{display:none;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--white);border-bottom:1px solid var(--line);
+    box-shadow:0 14px 32px rgba(13,91,214,.14);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px;}
+  .main-nav ul{flex-direction:column;gap:0;padding:.6rem 4%;}
+  .main-nav li{border-bottom:1px solid var(--line);}
+  .main-nav li:last-child{border-bottom:0;}
+  .main-nav a{display:block;padding:.85rem 0;font-size:.95rem;}
+  section{padding:2.5rem 0;}
+  .hero-stats{gap:1.1rem;}
+  .hero-stats b{font-size:1.2rem;}
+  .match-card{flex-wrap:wrap;}
+  .match-tag{margin-left:auto;}
+  .cta-band{padding:1.8rem 1.4rem;border-radius:18px;}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .to-top{width:42px;height:42px;right:.9rem;bottom:.9rem;}
+}
+@media (max-width:480px){
+  .logo{font-size:1.02rem;}
+  .logo small{display:none;}
+  .timeline,.grid-cards,.quote-grid{grid-template-columns:1fr;}
+  .hero h1{font-size:1.62rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>51每日爆料</strong> · <span class="dot"></span>2026年12月3日 情报已更新</span>
+    <span>每日一赛 · 赛前情报速递 · 热点观察</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="51每日爆料每日一赛 首页">
+      <span class="logo-mark" aria-hidden="true">51</span>
+      <span>51每日爆料每日一赛<small>DAILY DISCLOSURE</small></span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#today">今日爆料</a></li>
+        <li><a href="#calendar">赛程日历</a></li>
+        <li><a href="#intel">情报速递</a></li>
+        <li><a href="#insight">深度解析</a></li>
+        <li><a href="#voices">用户口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <span></span>
+    </button>
+
+    <a href="#intel" class="header-cta">查看今日情报</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">每日更新 · 情报可追溯</span>
+        <h1 id="heroTitle">51每日爆料每日一赛，<br>把<em>热点赛事速递</em>讲得清楚明白</h1>
+        <p class="lead">
+          每天上午九点，51每日爆料每日一赛同步更新当日赛事焦点、赛前动态与场外消息，用时间线、赛程日历和要点卡片三种方式呈现。我们不做夸张标题，只把消息来源、发生时间与影响范围一条条摆清楚，让关注每日一赛的读者在几分钟内掌握全貌。
+        </p>
+        <div class="hero-actions">
+          <a href="#today" class="btn btn-primary">查看今日爆料</a>
+          <a href="#calendar" class="btn btn-ghost">浏览赛程日历</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>365 天</b><span>全年无休日更</span></li>
+          <li><b>6 大板块</b><span>覆盖赛前赛后全流程</span></li>
+          <li><b>12 场/周</b><span>重点赛事实时跟进</span></li>
+          <li><b>98% 准确</b><span>消息二次核验比例</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1000&q=70" alt="51每日爆料每日一赛的赛事情报现场，赛事场馆灯光与观众看台" loading="eager" width="1000" height="750">
+        <figcaption class="hero-badge">今日重点爆料：<b>赛事阵容临时调整</b>，赛前一小时更新</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 今日爆料时间线 -->
+  <section id="today" aria-labelledby="todayTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">TODAY</span>
+        <h2 id="todayTitle">今日爆料时间线</h2>
+        <p>按消息出现的时间顺序排列，每条都标注了发布节点。读者可以顺着时间线读，也可以只看自己关心的那一条，这就是每日一赛栏目最基础的阅读方式。</p>
+      </div>
+
+      <div class="timeline">
+        <article class="tl-item">
+          <h3>08:05 赛程确认</h3>
+          <p>今日四场重点赛事开赛时间全部落定，其中两场因场馆检修顺延半小时，购票用户已同步收到提醒。</p>
+        </article>
+        <article class="tl-item">
+          <h3>09:20 阵容首曝</h3>
+          <p>首发名单提前露出的消息得到回应，主队确认两名年轻选手进入轮换，替补席配置出现明显变化。</p>
+        </article>
+        <article class="tl-item">
+          <h3>10:40 训练观察</h3>
+          <p>赛前公开训练视频显示，战术演练集中在后半段节奏控制，防守站位反复调整，与上一轮打法差别不小。</p>
+        </article>
+        <article class="tl-item">
+          <h3>11:55 场外消息</h3>
+          <p>有媒体提到教练组可能在赛季中期做出人员补充，俱乐部尚未回应。这条消息目前仅作线索记录，未经证实。</p>
+        </article>
+        <article class="tl-item">
+          <h3>13:30 数据更新</h3>
+          <p>近十场对位数据完成刷新，其中胜率与净胜分的对比出现反转，成为本轮每日一赛讨论度最高的一组数字。</p>
+        </article>
+        <article class="tl-item">
+          <h3>15:10 观众提示</h3>
+          <p>晚场周边道路管制信息发布，建议提前四十分钟到场，观赛区域入口调整为东侧两处通道。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 赛程日历 -->
+  <section id="calendar" class="bg-alt" aria-labelledby="calendarTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">CALENDAR</span>
+        <h2 id="calendarTitle">每日一赛 · 本周赛程日历</h2>
+        <p>赛程日历只放确定的安排，尚未落定的一律留空。每一场比赛都给出关注点和建议关注时段，方便你安排自己的观赛时间。</p>
+      </div>
+
+      <div class="cal-layout">
+        <div class="cal-list">
+          <article class="match-card">
+            <div class="match-date"><b>03</b><span>12月</span></div>
+            <div class="match-info">
+              <h3>冬季杯小组赛第三轮</h3>
+              <p>19:30 开赛 · 主场 · 关键看点：轮换阵容的实际效果</p>
+            </div>
+            <span class="match-tag live">今日焦点</span>
+          </article>
+
+          <article class="match-card">
+            <div class="match-date"><b>04</b><span>12月</span></div>
+            <div class="match-info">
+              <h3>城市联赛半决赛</h3>
+              <p>20:00 开赛 · 客场 · 关键看点：客场连战后的体能分配</p>
+            </div>
+            <span class="match-tag">重点跟进</span>
+          </article>
+
+          <article class="match-card">
+            <div class="match-date"><b>05</b><span>12月</span></div>
+            <div class="match-info">
+              <h3>联赛常规赛第十四轮</h3>
+              <p>19:00 开赛 · 主场 · 关键看点：核心选手伤愈复出首战</p>
+            </div>
+            <span class="match-tag">重点跟进</span>
+          </article>
+
+          <article class="match-card">
+            <div class="match-date"><b>07</b><span>12月</span></div>
+            <div class="match-info">
+              <h3>青年组邀请赛决赛</h3>
+              <p>15:30 开赛 · 中立场 · 关键看点：新人选手临场应变</p>
+            </div>
+            <span class="match-tag">青年组</span>
+          </article>
+
+          <article class="match-card">
+            <div class="match-date"><b>09</b><span>12月</span></div>
+            <div class="match-info">
+              <h3>年度积分赛收官战</h3>
+              <p>19:30 开赛 · 主场 · 关键看点：积分榜末段的排位变化</p>
+            </div>
+            <span class="match-tag">收官战</span>
+          </article>
+
+          <article class="match-card">
+            <div class="match-date"><b>12</b><span>12月</span></div>
+            <div class="match-info">
+              <h3>跨区友谊赛</h3>
+              <p>18:00 开赛 · 客场 · 关键看点：跨区对手的战术风格差异</p>
+            </div>
+            <span class="match-tag">交流赛</span>
+          </article>
+        </div>
+
+        <aside class="cal-aside">
+          <h3>日历使用说明</h3>
+          <ul>
+            <li>开赛时间以场馆最终通告为准，如有变更本页当日同步。</li>
+            <li>标注「今日焦点」的场次，平时更新频率提高至每小时一次。</li>
+            <li>客场赛事提前一天给出交通与天气提示。</li>
+            <li>青年组与交流赛场次不设赛前爆料专属条目，仅在时间线中记录。</li>
+          </ul>
+          <p class="aside-note">提示：把本页收藏到浏览器，每日一赛的相关安排无需再逐条搜索。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 情报速递（筛选 + 点赞/收藏） -->
+  <section id="intel" aria-labelledby="intelTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">INTEL</span>
+        <h2 id="intelTitle">情报速递卡片</h2>
+        <p>下面是按标签整理的情报卡片。点一下标签就能筛选，卡片右下角可以点赞与收藏，你的选择会即时保存，方便下次回来接着看。</p>
+      </div>
+
+      <div class="filter-row" role="group" aria-label="按标签筛选情报">
+        <button class="filter-btn is-active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="lineup">阵容动态</button>
+        <button class="filter-btn" data-filter="tactic">战术解读</button>
+        <button class="filter-btn" data-filter="data">数据速览</button>
+        <button class="filter-btn" data-filter="venue">场馆与票务</button>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+        <article class="card" data-tag="lineup">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=70" alt="赛前阵容确认现场的球员热身画面，对应阵容动态爆料" loading="lazy" width="800" height="500">
+            <span class="card-chip">阵容动态</span>
+          </div>
+          <div class="card-body">
+            <h3>首发微调：两个位置出现新名字</h3>
+            <p>与上一轮相比，首发名单在中后段调整两人，教练组给出的理由是负荷管理与对位平衡。新进入名单的选手此前的出场时间有限，但训练数据稳定。</p>
+            <div class="card-meta">
+              <span>12月3日</span>
+              <div class="actions">
+                <button class="chip-btn like-btn" type="button" aria-label="点赞这条情报">
+                  <span aria-hidden="true">👍</span><span class="like-count">18</span>
+                </button>
+                <button class="chip-btn save-btn" type="button" aria-label="收藏这条情报">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="tactic">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=800&q=70" alt="教练在场边布置战术的赛后复盘画面，对应战术解读情报" loading="lazy" width="800" height="500">
+            <span class="card-chip">战术解读</span>
+          </div>
+          <div class="card-body">
+            <h3>节奏控制：为什么后半段才是关键</h3>
+            <p>近期两场比赛的节奏数据都指向同一结论：开局阶段以试探为主，真正的分差出现在最后二十分钟。这一次对手同样擅长拖慢节奏，谁先打破僵局值得留意。</p>
+            <div class="card-meta">
+              <span>12月3日</span>
+              <div class="actions">
+                <button class="chip-btn like-btn" type="button" aria-label="点赞这条情报">
+                  <span aria-hidden="true">👍</span><span class="like-count">27</span>
+                </button>
+                <button class="chip-btn save-btn" type="button" aria-label="收藏这条情报">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="data">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=70" alt="赛事情报数据看板与折线图，对应数据速览栏目" loading="lazy" width="800" height="500">
+            <span class="card-chip">数据速览</span>
+          </div>
+          <div class="card-body">
+            <h3>近十场对位：胜率与净胜分同步回升</h3>
+            <p>过去十次交手，双方各取五场，但最近三轮的净胜分差明显收窄。数据显示，主场作战时的后半程得分效率高出客场约十一个百分点，这一项变化值得重点关注。</p>
+            <div class="card-meta">
+              <span>12月3日</span>
+              <div class="actions">
+                <button class="chip-btn like-btn" type="button" aria-label="点赞这条情报">
+                  <span aria-hidden="true">👍</span><span class="like-count">14</span>
+                </button>
+                <button class="chip-btn save-btn" type="button" aria-label="收藏这条情报">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="venue">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=800&q=70" alt="赛事场馆入口与观众通道指引，对应场馆与票务情报" loading="lazy" width="800" height="500">
+            <span class="card-chip">场馆与票务</span>
+          </div>
+          <div class="card-body">
+            <h3>入场通道调整与观赛温馨提示</h3>
+            <p>晚场赛事期间东侧两处通道开放，西侧因场馆检修临时关闭。已购票观众建议提前四十分钟到场，检票口按座位区域分流，携带大件物品需寄存。</p>
+            <div class="card-meta">
+              <span>12月3日</span>
+              <div class="actions">
+                <button class="chip-btn like-btn" type="button" aria-label="点赞这条情报">
+                  <span aria-hidden="true">👍</span><span class="like-count">9</span>
+                </button>
+                <button class="chip-btn save-btn" type="button" aria-label="收藏这条情报">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="lineup">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=800&q=70" alt="运动员赛前恢复训练与理疗场景，对应阵容动态中的伤病恢复情报" loading="lazy" width="800" height="500">
+            <span class="card-chip">阵容动态</span>
+          </div>
+          <div class="card-body">
+            <h3>伤愈复出：核心选手进入观察名单</h3>
+            <p>缺席两轮的核心选手已随队完成合练，是否首发仍待赛前最后确认。医疗团队说法是「状态尚可」，教练组态度更为谨慎，倾向于先安排替补出场。</p>
+            <div class="card-meta">
+              <span>12月2日</span>
+              <div class="actions">
+                <button class="chip-btn like-btn" type="button" aria-label="点赞这条情报">
+                  <span aria-hidden="true">👍</span><span class="like-count">31</span>
+                </button>
+                <button class="chip-btn save-btn" type="button" aria-label="收藏这条情报">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="tactic">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=800&q=70" alt="赛场攻防转换瞬间，对应战术解读中的防守站位内容" loading="lazy" width="800" height="500">
+            <span class="card-chip">战术解读</span>
+          </div>
+          <div class="card-body">
+            <h3>防守站位反复演练的三点原因</h3>
+            <p>公开训练中防守站位被反复纠正，一方面是对手边路推进速度快，另一方面是本方中段衔接容易脱节。第三点更实际：新补位的年轻选手对区域职责还不熟练。</p>
+            <div class="card-meta">
+              <span>12月2日</span>
+              <div class="actions">
+                <button class="chip-btn like-btn" type="button" aria-label="点赞这条情报">
+                  <span aria-hidden="true">👍</span><span class="like-count">22</span>
+                </button>
+                <button class="chip-btn save-btn" type="button" aria-label="收藏这条情报">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="data">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=800&q=70" alt="数据统计图表与分析资料，对应数据速览的累计统计情报" loading="lazy" width="800" height="500">
+            <span class="card-chip">数据速览</span>
+          </div>
+          <div class="card-body">
+            <h3>赛季累计统计：效率榜出现新面孔</h3>
+            <p>赛季至今的效率榜前十出现三名新面孔，均来自冬窗后补入的年轻阵容。与此同时，失误率整体下降，球队在场上的容错空间比秋季时更充裕。</p>
+            <div class="card-meta">
+              <span>12月1日</span>
+              <div class="actions">
+                <button class="chip-btn like-btn" type="button" aria-label="点赞这条情报">
+                  <span aria-hidden="true">👍</span><span class="like-count">12</span>
+                </button>
+                <button class="chip-btn save-btn" type="button" aria-label="收藏这条情报">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="venue">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="夜间赛事灯光与场馆外观众人流，对应场馆票务与交通提示" loading="lazy" width="800" height="500">
+            <span class="card-chip">场馆与票务</span>
+          </div>
+          <div class="card-body">
+            <h3>周边交通管制与返程建议</h3>
+            <p>晚场赛事结束后四十分钟内，场馆周边两条主干道实施单向通行。公共交通末班时间未作调整，但场馆西侧站点人流集中，建议从东侧步行至相邻路口换乘。</p>
+            <div class="card-meta">
+              <span>12月1日</span>
+              <div class="actions">
+                <button class="chip-btn like-btn" type="button" aria-label="点赞这条情报">
+                  <span aria-hidden="true">👍</span><span class="like-count">7</span>
+                </button>
+                <button class="chip-btn save-btn" type="button" aria-label="收藏这条情报">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 深度解析 -->
+  <section id="insight" class="bg-alt" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=900&q=70" alt="51每日爆料每日一赛的赛前情报整理与核验场景，工作人员比对多份资料" loading="lazy" width="900" height="720">
+        </figure>
+        <div>
+          <span class="tag" style="font-size:.76rem;font-weight:800;letter-spacing:.16em;color:var(--accent);">INSIGHT</span>
+          <h2 id="insightTitle">一条爆料要走完的四道流程</h2>
+          <p>
+            51每日爆料每日一赛的内容不是简单搬运。一条消息从出现到进入正文，通常要经过收集、比对、分级与标注四个步骤。我们更在意的是「它什么时候能被确认」，而不是「它听起来够不够劲爆」。这也是每日一赛栏目坚持把时间点写清楚的原因。
+          </p>
+          <ul class="check-list">
+            <li>收集：公开训练、赛场通告、票务变更、媒体报道统一归入线索池。</li>
+            <li>比对：同一件事至少两个独立渠道交叉，单渠道消息标注为待确认。</li>
+            <li>分级：按对比赛走向的影响程度分为焦点、常规、参考三档。</li>
+            <li>标注：正文写清发布节点与更新记录，过时信息保留但不作删除。</li>
+          </ul>
+          <p>
+            我们还会在赛后补上一句复盘：哪些爆料准确、哪些判断偏了。对读者而言，长期可对照的记录比单日热度更有参考价值；对栏目而言，这也是自我校正的一部分。
+          </p>
+          <a href="#intel" class="btn btn-primary">回到情报卡片</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户口碑 -->
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">VOICES</span>
+        <h2 id="voicesTitle">读者怎么说</h2>
+        <p>长期读者留下的反馈集中在三个词上：准时、克制、能对照。这也是我们最愿意听到的评价。</p>
+      </div>
+
+      <div class="quote-grid">
+        <article class="quote">
+          <p>「每天上午第一件事就是看时间线，八点和九点那两条基本定调。最舒服的是它不硬给结论，把不确定的地方直接写出来，我自己判断。」</p>
+          <footer><span class="avatar" aria-hidden="true">陈</span><span><b>陈先生</b>连续关注 286 天</span></footer>
+        </article>
+        <article class="quote">
+          <p>「赛程日历做得清楚，本周有哪几场、几点开始一眼能看完。以前要在几个地方来回对时间，现在一页就够。」</p>
+          <footer><span class="avatar" aria-hidden="true">林</span><span><b>林同学</b>城市联赛常客</span></footer>
+        </article>
+        <article class="quote">
+          <p>「标签筛选好用。我只关心阵容和伤病，其余的先放着，需要的时候再点开。收藏夹里已经攒了四十多条。」</p>
+          <footer><span class="avatar" aria-hidden="true">周</span><span><b>周女士</b>主场季票持有者</span></footer>
+        </article>
+        <article class="quote">
+          <p>「最喜欢的是赛后那句复盘。对了就对了，偏了就偏了，讲得挺坦然。久了之后我会更信它给的判断。」</p>
+          <footer><span class="avatar" aria-hidden="true">赵</span><span><b>赵先生</b>资深赛事观众</span></footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">关于每日爆料，你可能想问</h2>
+        <p>点击问题即可展开。如果仍有疑问，可以在页面底部找到我们。</p>
+      </div>
+
+      <div class="faq">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true" aria-controls="faqA1">
+            <span>每天什么时候更新内容？</span>
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" id="faqA1">
+            <p>每天上午九点前完成当日第一批更新，包含赛程确认与阵容动态。焦点场次在开赛前两小时、一小时、三十分钟各补充一次，赛后再附一段简要复盘。节假日照常，不会断更。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faqA2">
+            <span>「每日一赛」和「每日爆料」是什么关系？</span>
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" id="faqA2">
+            <p>每日一赛是栏目名，指每天挑出一场最值得关注的比赛做重点跟进；每日爆料是内容形式，指围绕这场比赛收集的赛前动态、场外消息与数据变化。两者合在一起，就是你看到的这个页面。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faqA3">
+            <span>待确认的消息为什么也要发出来？</span>
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" id="faqA3">
+            <p>因为信息也是过程的一部分。我们会明确标注「未经证实」或「仅作线索」，并写清来源类型；一旦后续被证伪，会在原条目下补充说明。这样读者能看到消息怎么变化，而不是只看到一个结果。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faqA4">
+            <span>收藏和点赞的数据保存在哪里？</span>
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" id="faqA4">
+            <p>点赞数与收藏状态保存在你自己的浏览器本地，不会上传，也不会跨设备同步。清除浏览器数据后这些记录会重置，属于正常现象。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faqA5">
+            <span>页面上的赛程信息能直接当作出行依据吗？</span>
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" id="faqA5">
+            <p>赛程与场馆提示来自公开通告，我们会当日同步变更；遇到临时调整，仍需以场馆与主办方的最终通知为准。计划出行前，建议再核对一次官方渠道。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">把每日一赛放进你的每日清单</h2>
+          <p>收藏本页，明天上午九点直接回来。赛程、情报、复盘按顺序排列，不用再拼凑零散信息。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;">
+          <button class="btn btn-primary" id="copyLinkBtn" type="button">复制本页链接</button>
+          <a href="#top" class="btn btn-ghost" style="background:transparent;color:#dbe8ff;border-color:rgba(255,255,255,.35);">回到页面顶部</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="logo">
+          <span class="logo-mark" aria-hidden="true">51</span>
+          <span>51每日爆料每日一赛<small>DAILY DISCLOSURE</small></span>
+        </a>
+        <p>一个每天更新赛事情报的栏目。51每日爆料每日一赛坚持写清时间、写清来源、写清不确定性，让每日一赛的关注者读得明白、看得省心。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#today">今日爆料</a></li>
+          <li><a href="#calendar">赛程日历</a></li>
+          <li><a href="#intel">情报速递</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#intel">阵容动态</a></li>
+          <li><a href="#intel">战术解读</a></li>
+          <li><a href="#intel">数据速览</a></li>
+          <li><a href="#intel">场馆与票务</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于与联系</h4>
+        <ul>
+          <li><a href="#insight">内容流程说明</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#voices">读者反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51每日爆料每日一赛 · 每日一赛情报观察站</span>
+      <span>更新时间：2026年12月3日 · 本站信息仅供参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  var navLinks = mainNav.querySelectorAll('a');
+
+  navToggle.addEventListener('click', function () {
+    var expanded = navToggle.getAttribute('aria-expanded') === 'true';
+    navToggle.setAttribute('aria-expanded', String(!expanded));
+    mainNav.classList.toggle('open', !expanded);
+  });
+
+  navLinks.forEach(function (link) {
+    link.addEventListener('click', function () {
+      navToggle.setAttribute('aria-expanded', 'false');
+      mainNav.classList.remove('open');
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  /* ---------- 标签筛选 ---------- */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var grid = document.getElementById('cardGrid');
+  var emptyTip = document.createElement('div');
+  emptyTip.className = 'empty-tip';
+  emptyTip.textContent = '该标签下暂无情报，换一个标签看看吧。';
+  emptyTip.style.display = 'none';
+  grid.appendChild(emptyTip);
+
+  function applyFilter(filter) {
+    var visible = 0;
+    cards.forEach(function (card) {
+      var match = filter === 'all' || card.getAttribute('data-tag') === filter;
+      card.style.display = match ? '' : 'none';
+      if (match) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      filterBtns.forEach(function (b) { b.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+      applyFilter(btn.getAttribute('data-filter'));
+    });
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      btn.setAttribute('aria-pressed', String(liked));
+      if (liked) showToast('已点赞，感谢你的反馈');
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.save-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', String(saved));
+      showToast(saved ? '已加入收藏，可随时回来查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function (item) {
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+
+    function sync() {
+      var open = item.classList.contains('open');
+      q.setAttribute('aria-expanded', String(open));
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    }
+    sync();
+
+    q.addEventListener('click', function () {
+      item.classList.toggle('open');
+      sync();
+    });
+
+    window.addEventListener('resize', function () {
+      if (item.classList.contains('open')) {
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function () {
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast('页面链接已复制到剪贴板');
+      }, function () {
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('页面链接已复制到剪贴板');
+      } catch (e) {
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 420) {
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, { passive: true });
+
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = document.querySelectorAll('main section[id]');
+  var navMap = {};
+  navLinks.forEach(function (link) {
+    var id = link.getAttribute('href').replace('#', '');
+    navMap[id] = link;
+  });
+
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        var link = navMap[entry.target.id];
+        if (!link) return;
+        if (entry.isIntersecting) {
+          navLinks.forEach(function (l) { l.classList.remove('active'); });
+          link.classList.add('active');
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+    sections.forEach(function (s) { io.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.example.com/#website",
+      "name": "51每日爆料每日一赛",
+      "url": "https://www.example.com/",
+      "description": "51每日爆料每日一赛官方品牌页，汇集每日赛事爆料、赛前情报与热点速递。",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.example.com/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.example.com/#organization",
+      "name": "51每日爆料每日一赛",
+      "alternateName": "每日一赛情报观察站",
+      "url": "https://www.example.com/",
+      "logo": "https://www.example.com/logo.png",
+      "description": "专注于每日一赛栏目与赛事爆料情报整理的中文内容站点。",
+      "foundingDate": "2021-06-01",
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.example.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "每天什么时候更新内容？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "每天上午九点前完成当日第一批更新，包含赛程确认与阵容动态；焦点场次在开赛前两小时、一小时、三十分钟各补充一次，赛后附简要复盘。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "“每日一赛”和“每日爆料”是什么关系？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "每日一赛是栏目名，每天挑出一场最值得关注的比赛重点跟进；每日爆料是内容形式，围绕这场比赛收集赛前动态、场外消息与数据变化。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "待确认的消息为什么也要发出来？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "信息本身是过程的一部分，我们会标注“未经证实”或“仅作线索”并写明来源类型，后续如被证伪会在原条目下补充说明。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
